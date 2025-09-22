@@ -74,3 +74,12 @@ venv.bak/
 *.temp
 temp/
 tmp/
+
+# SQLite training outputs
+finetune/outputs/
+finetune/data/processed_datasets/
+*.pkl
+
+# SQLite databases (keep structure but not data)
+*.db
+!data/sqlite/.gitkeep
